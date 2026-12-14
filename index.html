@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Calling and the Lonely International Student</title>
+<meta name="claude:search" content="A one-page website for a new media final project about video calling and loneliness among international students. It covers the history of video calls from the 1964 Picturephone to Zoom, research on Zoom fatigue and homesickness, pros and cons, and a proposed campus platform called Home and Here with a time-zone call planner. Dark background with bold coral, blue and yellow colours, like a project showcase or landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a0a0f;--bg2:#13131c;--ink:#f4f3f8;--dim:#a9a8b8;--coral:#ff5b4a;--blue:#3f8cff;--sun:#ffd23f;--mint:#2fe0a5;--line:#2a2a38}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0 0 .5em;font-weight:800}
+h2{font-size:clamp(32px,5vw,50px)}h3{font-size:22px;line-height:1.2}
+p{margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:84px 0}
+.lead{font-size:19px;color:var(--dim);max-width:62ch}
+.src{font-size:13px;color:var(--dim);margin-top:28px}
+a{color:var(--blue)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:rgba(10,10,15,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.logo{font:900 19px Archivo,sans-serif;color:var(--ink);text-decoration:none;flex:none}
+.logo b{color:var(--coral)}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.links a{flex:none;color:var(--dim);text-decoration:none;font-size:15px;font-weight:500;padding:10px 12px;border-radius:8px}
+.links a:hover,.links a:focus-visible{color:var(--ink);background:var(--bg2)}
+</style>
+<nav><div class="wrap">
+<a class="logo" href="#top">Home <b>&amp;</b> Here</a>
+<div class="links">
+<a href="#tech">Technology</a><a href="#history">History</a><a href="#impact">Impact</a><a href="#problem">The problem</a><a href="#idea">My idea</a><a href="#refs">Sources</a>
+</div></div></nav>
+
+<style>
+.hero{padding:56px 0 72px;background:radial-gradient(ellipse at 80% 30%,rgba(63,140,255,.22),transparent 60%),radial-gradient(ellipse at 10% 90%,rgba(255,91,74,.18),transparent 55%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center}
+.tag{display:inline-block;background:var(--coral);color:#140504;font-weight:700;font-size:14px;padding:6px 12px;border-radius:99px;margin-bottom:22px}
+.hero h1{font-size:clamp(40px,6vw,64px);font-weight:900}
+.hero h1 span{color:var(--sun)}
+.q{font-size:21px;color:var(--ink);border-left:4px solid var(--blue);padding-left:16px;margin:22px 0}
+.by{color:var(--dim);font-size:15px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:12px;font-weight:700;text-decoration:none}
+.btn.p{background:var(--sun);color:#1a1400}.btn.s{border:2px solid var(--line);color:var(--ink)}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+<div>
+<span class="tag">New Media final project · Part 1 pitch</span>
+<h1>Video calling &amp; the lonely <span>international student</span></h1>
+<p class="q">Can the technology that keeps us connected to home also help us feel at home?</p>
+<p class="by">Amayra Arora · University of Illinois Urbana-Champaign · November 2026</p>
+<div class="btns"><a class="btn p" href="#idea">See my idea: Home &amp; Here</a><a class="btn s" href="#history">Start with the history</a></div>
+</div>
+<svg viewBox="0 0 560 440" role="img" aria-label="A laptop in Champaign at 9 PM on a video call with family in India at 8:30 AM the next morning">
+<defs><linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2a6b"/><stop offset="1" stop-color="#0c1033"/></linearGradient>
+<linearGradient id="day" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff6f4a"/></linearGradient></defs>
+<!-- laptop -->
+<rect x="40" y="40" width="480" height="300" rx="18" fill="#1d1d29" stroke="#3a3a4d" stroke-width="3"/>
+<rect x="58" y="58" width="444" height="264" rx="8" fill="url(#day)"/>
+<!-- window + sun in India -->
+<rect x="330" y="80" width="130" height="100" rx="6" fill="#ffe7a8"/><circle cx="420" cy="115" r="22" fill="#fff6d0"/>
+<line x1="395" y1="80" x2="395" y2="180" stroke="#e8a75a" stroke-width="5"/>
+<!-- family: parents and sister -->
+<g fill="#5a2a1e"><circle cx="160" cy="175" r="30"/><circle cx="250" cy="168" r="32"/><circle cx="330" cy="205" r="24"/></g>
+<g fill="#ffd9b8"><circle cx="160" cy="180" r="24"/><circle cx="250" cy="174" r="26"/><circle cx="330" cy="209" r="19"/></g>
+<path d="M112 322c0-60 22-96 48-96s48 36 48 96z" fill="#3f8cff"/>
+<path d="M196 322c0-66 24-104 54-104s54 38 54 104z" fill="#2fe0a5"/>
+<path d="M296 322c0-48 16-78 34-78s34 30 34 78z" fill="#ffd23f"/>
+<g fill="#5a2a1e"><circle cx="152" cy="178" r="2.6"/><circle cx="168" cy="178" r="2.6"/><circle cx="242" cy="172" r="2.8"/><circle cx="258" cy="172" r="2.8"/><circle cx="324" cy="208" r="2.2"/><circle cx="336" cy="208" r="2.2"/></g>
+<g fill="none" stroke="#5a2a1e" stroke-width="2.4" stroke-linecap="round"><path d="M152 190q8 7 16 0"/><path d="M241 185q9 8 18 0"/><path d="M324 218q6 5 12 0"/></g>
+<rect x="74" y="72" width="150" height="34" rx="17" fill="rgba(0,0,0,.45)"/>
+<text x="90" y="95" fill="#fff" font-family="Inter" font-size="15" font-weight="600">Noida · 8:30 AM</text>
+<!-- self view: student at night -->
+<rect x="370" y="220" width="118" height="88" rx="8" fill="url(#night)" stroke="#fff" stroke-width="3"/>
+<circle cx="470" cy="238" r="7" fill="#fff6d0"/><circle cx="474" cy="235" r="6" fill="#1b2a6b"/>
+<circle cx="425" cy="262" r="17" fill="#1a0f0c"/><circle cx="425" cy="266" r="13" fill="#e8b48f"/>
+<path d="M398 308c0-26 12-38 27-38s27 12 27 38z" fill="#ff5b4a"/>
+<text x="380" y="300" fill="#fff" font-family="Inter" font-size="11" font-weight="600">You</text>
+<!-- base -->
+<path d="M10 340h540l-28 34H38z" fill="#2a2a38"/><rect x="236" y="346" width="88" height="8" rx="4" fill="#15151e"/>
+<!-- call bar -->
+<g transform="translate(200 284)"><circle cx="20" cy="20" r="18" fill="#ff3b30"/><path d="M11 22q9-8 18 0" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round"/><circle cx="66" cy="20" r="18" fill="rgba(0,0,0,.5)"/><rect x="58" y="13" width="12" height="14" rx="2" fill="#fff"/><path d="M70 17l7-4v14l-7-4z" fill="#fff"/></g>
+<!-- labels -->
+<rect x="58" y="394" width="210" height="36" rx="18" fill="#1d2b55"/>
+<text x="76" y="418" fill="#cfe0ff" font-family="Inter" font-size="15" font-weight="600">Champaign · 9:00 PM</text>
+<text x="300" y="418" fill="#ffd23f" font-family="Archivo" font-size="17" font-weight="800">11½ hours apart</text>
+</svg>
+</div></header>
+
+<style>
+#tech{background:var(--bg2)}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px}
+.apps{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 26px}
+.apps span{padding:8px 14px;border-radius:10px;font-weight:600;font-size:15px;background:#20202d;border:1px solid var(--line)}
+.facts{display:grid;gap:14px}
+.fact{padding:18px 20px;border-radius:14px;background:#1b1b26}
+.fact b{display:block;color:var(--sun);font-size:14px;margin-bottom:2px}
+.why{background:var(--blue);color:#06122b;border-radius:22px;padding:32px}
+.why h3{font-size:28px}
+.why p{font-size:18px;margin-bottom:.8em}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+</style>
+<section id="tech"><div class="wrap two">
+<div>
+<h2>The technology: video calling</h2>
+<p class="lead">Real-time, two-way audio and video over the internet, on the phone in your pocket or the laptop on your desk.</p>
+<div class="apps"><span>FaceTime</span><span>WhatsApp video</span><span>Google Meet</span><span>Zoom</span><span>Microsoft Teams</span></div>
+<div class="facts">
+<div class="fact"><b>What people use it for</b>Family calls, online classes, remote work and telehealth.</div>
+<div class="fact"><b>Its key feature</b>You see faces, expressions and surroundings, not just hear a voice.</div>
+</div>
+</div>
+<div class="why">
+<h3>Why I chose it</h3>
+<p>I'm an international student from India studying at UIUC. Video calls are how I stay close to my family across a 10½ to 11½ hour time difference.</p>
+<p>I want to understand why seeing home on a screen can comfort us, and why it sometimes makes homesickness worse.</p>
+</div>
+</div></section>
+
+<style>
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.col{border-radius:18px;padding:26px;background:var(--bg2);border-top:6px solid var(--c)}
+.col h3{color:var(--c)}
+.col ul{margin:0;padding-left:20px}.col li{margin-bottom:10px}
+@media(max-width:860px){.cols3{grid-template-columns:1fr}}
+</style>
+<section id="research"><div class="wrap">
+<h2>What I know, what research says, what I want to learn</h2>
+<div class="cols3">
+<div class="col" style="--c:var(--mint)"><h3>What I already know</h3><ul><li>Video calls became everyday life during COVID-19.</li><li>Most international students call home regularly.</li><li>"Zoom fatigue" is a real, widely reported feeling.</li></ul></div>
+<div class="col" style="--c:var(--blue)"><h3>What research says</h3><ul><li>In a survey of 280 first-year international students in the U.S., online contact with home was linked to keeping their home identity and feeling supported (Cemalcilar et al., 2005).</li><li>During the pandemic, video chats were linked to more stress and loneliness than phone calls (Pennington, 2021).</li></ul></div>
+<div class="col" style="--c:var(--coral)"><h3>What I hope to learn</h3><ul><li>When do video calls help loneliness, and when do they hurt?</li><li>How often should students call home?</li><li>Can video tools help students make friends here, not just stay close to there?</li></ul></div>
+</div>
+</div></section>
+
+<style>
+#history{background:var(--bg2)}
+.fail{display:grid;grid-template-columns:auto minmax(0,1fr);gap:36px;align-items:start;margin:30px 0 56px}
+.year{font:900 clamp(72px,12vw,140px)/.85 Archivo,sans-serif;color:var(--coral)}
+.fail ul{margin:0;padding-left:20px}.fail li{margin-bottom:10px}
+.fail b{color:var(--sun)}
+.tl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;position:relative}
+.tl::before{content:"";position:absolute;left:0;right:0;top:27px;height:4px;background:linear-gradient(90deg,var(--coral),var(--sun),var(--mint),var(--blue))}
+.st{padding-right:16px;position:relative}
+.dot{width:58px;height:58px;border-radius:50%;background:var(--bg);border:4px solid var(--c);display:grid;place-items:center;font:800 13px Archivo,sans-serif;color:var(--c);position:relative}
+.st h3{margin:16px 0 6px;font-size:19px}
+.st .y{font:800 24px Archivo,sans-serif;color:var(--c)}
+.st p{font-size:15px;color:var(--dim)}
+.pattern{margin-top:36px;padding:24px 28px;border-radius:18px;background:var(--sun);color:#1a1400;font-size:19px;font-weight:500}
+@media(max-width:900px){.tl{grid-template-columns:1fr}.tl::before{left:27px;right:auto;top:0;bottom:0;width:4px;height:auto;background:linear-gradient(var(--coral),var(--sun),var(--mint),var(--blue))}.st{display:grid;grid-template-columns:58px minmax(0,1fr);column-gap:18px;padding:0 0 22px}.st .dot{grid-row:span 3}.st h3{margin-top:4px}.fail{grid-template-columns:1fr;gap:12px}}
+</style>
+<section id="history"><div class="wrap">
+<h2>History: it began as a famous failure</h2>
+<div class="fail">
+<div class="year">1964</div>
+<div>
+<p class="lead" style="color:var(--ink)">AT&amp;T's Picturephone debuted at the New York World's Fair.</p>
+<ul>
+<li><b>Where it started:</b> Bell Labs built it. Fair visitors used booths to video-call people at Disneyland in California.</li>
+<li><b>First public service (June 1964):</b> booths in New York, Washington and Chicago cost $16 to $27 for the first three minutes, and calls had to be booked ahead.</li>
+<li><b>Second try (1970):</b> launched in Pittsburgh and Chicago, then withdrawn a few years later. AT&amp;T's own historian called it the Bell System's "most famous failure."</li>
+<li><b>Why it failed:</b> too expensive, needed extra phone lines, and too inconvenient for everyday use.</li>
+</ul>
+</div>
+</div>
+<h3 style="font-size:28px;margin-bottom:28px">How it evolved: from booths to pockets</h3>
+<div class="tl" id="tl"></div>
+<p class="pattern"><b>The pattern:</b> the idea stayed the same for 60 years. What changed was cost and convenience: free software on devices people already carry.</p>
+<p class="src">Sources: Engineering and Technology History Wiki; BizTech Magazine (2017); Big Think; Just Collecting (Bonhams); Silicon UK; Paste Magazine (2023); Engadget (2020); 9to5Google (2025)</p>
+</div></section>
+
+<style>
+.imp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.card{border-radius:20px;padding:28px;background:var(--c);color:#0b0b10}
+.card h3{font-size:26px}
+.card svg{width:44px;height:44px;margin-bottom:14px}
+.card p{font-size:16px}
+.card .big{font:900 38px/1 Archivo,sans-serif;margin:6px 0 4px}
+@media(max-width:860px){.imp{grid-template-columns:1fr}}
+</style>
+<section id="impact"><div class="wrap">
+<h2>Social &amp; psychological impacts</h2>
+<p class="lead">The same screen can drain us, make home feel further away, and still be a lifeline.</p>
+<div class="imp">
+<div class="card" style="--c:var(--coral)">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+<h3>Zoom fatigue</h3>
+<p>Bailenson (2021) argues video calls drain us through "nonverbal overload": close-up eye contact, staring at our own face, and being stuck in one spot.</p>
+<div class="big">9,787</div>
+<p>people in a 2023 Stanford study backed this up, and women felt more fatigue (Fauville et al., 2023).</p>
+</div>
+<div class="card" style="--c:var(--sun)">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="4"/><path d="M2 21v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 4 1.5"/><path d="M17 15l5 5M22 15l-5 5"/></svg>
+<h3>Close, but not there</h3>
+<p>During the pandemic, video chats were linked to more stress and loneliness, while phone calls were linked to less (Pennington, 2021).</p>
+<p>Seeing someone without being with them can make the distance feel bigger.</p>
+</div>
+<div class="card" style="--c:var(--mint)">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 12 5.5 5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg>
+<h3>A lifeline to home</h3>
+<p>For first-year international students, online contact with home was linked to keeping their home identity and feeling socially supported (Cemalcilar et al., 2005).</p>
+<p>Video made school, work and family life possible during the 2020 lockdowns.</p>
+</div>
+</div>
+</div></section>
+
+<style>
+#proscons{background:var(--bg2)}
+.pc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}
+.pc>div{border-radius:20px;padding:28px;border:2px solid var(--c)}
+.pc h3{color:var(--c);font-size:28px}
+.pc ul{list-style:none;margin:0;padding:0}
+.pc li{padding:12px 0 12px 34px;border-bottom:1px solid var(--line);position:relative}
+.pc li:last-child{border:0}
+.pc li::before{content:var(--m);position:absolute;left:0;top:10px;width:24px;height:24px;border-radius:50%;background:var(--c);color:#0b0b10;font-weight:900;display:grid;place-items:center;font-size:16px}
+@media(max-width:760px){.pc{grid-template-columns:1fr}}
+</style>
+<section id="proscons"><div class="wrap">
+<h2>Pros and cons</h2>
+<div class="pc">
+<div style="--c:var(--mint);--m:'+'"><h3>Pros</h3><ul>
+<li>Free, face-to-face contact with anyone in the world</li>
+<li>Families can share daily life: meals, festivals, birthdays</li>
+<li>Kept school, work and healthcare running in 2020</li>
+<li>Helps students hold on to home identity and support</li></ul></div>
+<div style="--c:var(--coral);--m:'−'"><h3>Cons</h3><ul>
+<li>Tiring: "nonverbal overload" and Zoom fatigue</li>
+<li>Can feel "close but not there" and deepen loneliness</li>
+<li>Time-zone gaps make calls hard to schedule</li>
+<li>A supplement, not a replacement, for in-person contact</li>
+<li>Needs good internet and devices (the digital divide)</li></ul></div>
+</div>
+<p class="src">Sources: Bailenson (2021); Pennington (2021); Cemalcilar et al. (2005); Abubakar (2026), East Tennessee State University thesis</p>
+</div></section>
+
+<style>
+#problem{background:var(--coral);color:#160403}
+#problem .lead{color:#3a0e08}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:34px 0}
+.stat{background:#160403;color:var(--ink);border-radius:20px;padding:28px}
+.stat .n{font:900 clamp(48px,7vw,76px)/1 Archivo,sans-serif;color:var(--sun);margin-bottom:10px}
+.stat:nth-child(2) .n{color:var(--blue)}.stat:nth-child(3) .n{color:var(--mint)}
+.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.notes p{background:rgba(255,255,255,.18);border-radius:16px;padding:20px 22px;margin:0;font-size:17px;font-weight:500}
+#problem .src{color:#3a0e08}
+@media(max-width:860px){.stats,.notes{grid-template-columns:1fr}}
+</style>
+<section id="problem"><div class="wrap">
+<h2>The social problem: international student loneliness</h2>
+<p class="lead">A huge, growing group of students is far from home, and many of them feel it.</p>
+<div class="stats">
+<div class="stat"><div class="n">1.18M</div>international students in the U.S. in 2024/25, about 6% of all college students</div>
+<div class="stat"><div class="n">363,019</div>of them from India, the largest group</div>
+<div class="stat"><div class="n">3 in 4</div>international students at one UK university were affected by loneliness</div>
+</div>
+<div class="notes">
+<p>International students report more homesickness and discrimination than U.S. students. Younger students and those with less English were the most homesick (Poyrazli &amp; Lopez, 2007).</p>
+<p>Students who used more university services were less lonely (Wawera &amp; McCamley, 2019), so support can make a difference.</p>
+</div>
+<p class="src">Sources: IIE Open Doors 2025; New India Abroad (2025); Wawera &amp; McCamley (2019); Poyrazli &amp; Lopez (2007)</p>
+</div></section>
+
+<style>
+#idea{background:radial-gradient(ellipse at 90% 0%,rgba(63,140,255,.25),transparent 55%),var(--bg)}
+.idea-h{font-size:clamp(44px,8vw,88px);font-weight:900}
+.idea-h span{color:var(--coral)}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:36px 0}
+.f{background:var(--bg2);border-radius:20px;padding:28px;border:1px solid var(--line)}
+.f .num{width:48px;height:48px;border-radius:14px;background:var(--c);color:#0b0b10;font:900 24px Archivo,sans-serif;display:grid;place-items:center;margin-bottom:16px}
+.f h3{color:var(--c)}
+@media(max-width:860px){.feat{grid-template-columns:1fr}}
+</style>
+<section id="idea"><div class="wrap">
+<h2 class="idea-h">My idea: Home <span>&amp;</span> Here</h2>
+<p class="lead" style="font-size:22px;color:var(--ink)">A campus video platform that uses calls to <b style="color:var(--sun)">build</b> connection, not just keep it.</p>
+<div class="feat">
+<div class="f" style="--c:var(--coral)"><div class="num">1</div><h3>Calls with a purpose</h3><p>Group video sessions built around an activity: cooking a home recipe together, festival celebrations, watch parties. Research suggests video chats feel better with a purpose than as idle check-ins.</p></div>
+<div class="f" style="--c:var(--sun)"><div class="num">2</div><h3>Peers from home, here</h3><p>Matches new arrivals with older students from the same country at the same university, starting online before they even land.</p></div>
+<div class="f" style="--c:var(--mint)"><div class="num">3</div><h3>A bridge to campus</h3><p>Every online session points to a real, in-person campus event, because video works best as a supplement, and using university services is linked to less loneliness.</p></div>
+</div>
+</div></section>
+
+<style>
+.plan{background:var(--blue);color:#06122b;border-radius:24px;padding:32px;margin-top:-20px}
+.plan h3{font-size:30px}
+.plan .lead{color:#0d2150}
+.ctl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 22px}
+.ctl button{min-height:44px;padding:0 18px;border-radius:12px;border:2px solid #06122b;background:transparent;color:#06122b;font:700 15px Inter,sans-serif;cursor:pointer}
+.ctl button[aria-pressed=true]{background:#06122b;color:#fff}
+.ctl button:focus-visible,.plan input:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.row{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:center;margin-bottom:8px;font-weight:700;font-size:14px}
+.bar{display:grid;grid-template-columns:repeat(48,minmax(0,1fr));height:34px;border-radius:8px;overflow:hidden;background:#06122b}
+.bar i{display:block}
+.ticks{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;font-size:13px;margin-bottom:18px}
+.ticks div{display:flex;justify-content:space-between}
+.key{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;font-weight:600;margin-bottom:22px}
+.key span::before{content:"";display:inline-block;width:14px;height:14px;border-radius:4px;background:var(--k);margin-right:6px;vertical-align:-2px}
+.pick{background:#06122b;color:#fff;border-radius:18px;padding:22px 24px}
+.pick label{font-weight:700;display:block;margin-bottom:10px}
+.pick input{width:100%;height:32px;accent-color:var(--sun)}
+.out{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.out div{background:#122452;border-radius:14px;padding:14px 16px;font-size:14px;color:#cfe0ff}
+.out b{display:block;font:800 24px Archivo,sans-serif;color:#fff;margin-top:2px}
+#verdict b{font-size:20px}
+@media(max-width:640px){.out{grid-template-columns:1fr}.row,.ticks{grid-template-columns:72px minmax(0,1fr)}}
+</style>
+<div class="wrap" style="padding-bottom:84px">
+<div class="plan" id="planner">
+<h3>Plus: a time-zone planner</h3>
+<p class="lead">Finds good call windows with family back home. Try it: green is when both sides are awake and free (8 AM to 11 PM in each place).</p>
+<div class="ctl" role="group" aria-label="Time of year">
+<button id="w" aria-pressed="true">Winter (11½ hours apart)</button>
+<button id="s" aria-pressed="false">Summer (10½ hours apart)</button>
+</div>
+<div class="row"><span>Champaign</span><div class="bar" id="b1"></div></div>
+<div class="ticks"><span></span><div><span>12 AM</span><span>6 AM</span><span>12 PM</span><span>6 PM</span><span>12 AM</span></div></div>
+<div class="row"><span>India</span><div class="bar" id="b2"></div></div>
+<div class="key"><span style="--k:#2fe0a5">Good for both</span><span style="--k:#ffd23f">Awake here only</span><span style="--k:#3d4f80">Asleep</span></div>
+<div class="pick">
+<label for="t">Pick a call time in Champaign</label>
+<input type="range" id="t" min="0" max="47" value="42">
+<div class="out">
+<div>Champaign<b id="o1"></b></div>
+<div>India<b id="o2"></b></div>
+<div id="verdict">Verdict<b></b></div>
+</div>
+</div>
+<p style="font-size:13px;margin:16px 0 0">This idea can still change. Based on Pennington (2021), Wawera &amp; McCamley (2019) and Abubakar (2026).</p>
+</div>
+</div>
+
+<style>
+#refs{background:var(--bg2);border-top:1px solid var(--line)}
+#refs ol{columns:2 360px;column-gap:40px;padding-left:22px;margin:24px 0 0;color:var(--dim);font-size:15px}
+#refs li{break-inside:avoid;margin-bottom:14px}
+#refs i{color:var(--ink)}
+footer{padding:34px 0;text-align:center;color:var(--dim);font-size:14px}
+footer b{color:var(--ink)}
+</style>
+<section id="refs"><div class="wrap">
+<h2>References</h2>
+<ol>
+<li>Abubakar, H. (2026). <i>Family communication practices of African graduate students adapting to a new country</i> [Master's thesis, East Tennessee State University]. dc.etsu.edu/etd/4701</li>
+<li>Bailenson, J. N. (2021). Nonverbal overload: A theoretical argument for the causes of Zoom fatigue. <i>Technology, Mind, and Behavior, 2</i>(1).</li>
+<li>Big Think. (n.d.). The prehistory of Zoom: AT&amp;T's Picturephone. bigthink.com/the-past/prehistory-of-zoom</li>
+<li>BizTech Magazine. (2017, Feb. 1). AT&amp;T Picturephone helped usher in the video conference era. biztechmagazine.com</li>
+<li>Cemalcilar, Z., Falbo, T., &amp; Stapleton, L. M. (2005). Cyber communication: A new opportunity for international students' adaptation? <i>International Journal of Intercultural Relations, 29</i>(1), 91–110.</li>
+<li>Engadget. (2020). Zoom usage peaked at 300 million daily participants in April. engadget.com</li>
+<li>ETHW. (n.d.). Picturephone. <i>Engineering and Technology History Wiki</i>. ethw.org/Picturephone</li>
+<li>Fauville, G., Luo, M., Queiroz, A. C. M., Lee, A., Bailenson, J. N., &amp; Hancock, J. (2023). Video-conferencing usage dynamics and nonverbal mechanisms exacerbate Zoom fatigue, particularly for women. <i>Computers in Human Behavior Reports</i>.</li>
+<li>Institute of International Education. (2025, Nov. 17). <i>Open Doors 2025</i> [Press release]. iie.org/news/open-doors-2025-press-release</li>
+<li>Just Collecting. (n.d.). World's first picturephone up for auction at Bonhams. news.justcollecting.com</li>
+<li>New India Abroad. (2025). Indian student numbers in U.S. surge by 10 percent this year: Report. newindiaabroad.com</li>
+<li>Paste Magazine. (2023). 20 years of Skype: Innovation, stumbles and an uncertain future. pastemagazine.com</li>
+<li>Poyrazli, S., &amp; Lopez, M. D. (2007). An exploratory study of perceived discrimination and homesickness. <i>The Journal of Psychology, 141</i>(3), 263–280.</li>
+<li>Silicon UK. (n.d.). Tales in tech history: Skype and how it changed worldwide communications. silicon.co.uk</li>
+<li>UNLV. (2021, Mar. 5). Call me, maybe? UNLV study probes how people connected during the pandemic [N. Pennington]. unlv.edu</li>
+<li>Wawera, A.-S., &amp; McCamley, A. (2019). Loneliness among international students in the UK. <i>Journal of Further and Higher Education</i>.</li>
+<li>9to5Google. (2025, Feb. 28). Skype meets Google Duo's fate as Microsoft pushes users to Teams. 9to5google.com</li>
+</ol>
+</div></section>
+<footer><b>Home &amp; Here</b> · Amayra Arora · New Media final project · UIUC, 2026</footer>
+
+<script>
+{
+const steps=[
+['1964','Picturephone','Booked public booths; a novelty, not a habit.','var(--coral)'],
+['1992','VideoPhone 2500',"AT&T's colour videophone over regular phone lines; still too pricey.",'#ff8a3d'],
+['2003','Skype','Free internet calling; adds video in the mid-2000s and "Skype me" becomes a verb.','var(--sun)'],
+['2010','FaceTime','Video calling built into the smartphone itself; WhatsApp and others follow.','var(--mint)'],
+['2020','COVID-19 boom','Zoom jumps from 10 million to 300 million+ daily meeting participants in months.','#4fc3ff'],
+['2025','Skype retires','Microsoft shuts Skype on May 5 and moves users to Teams; video is now in every app.','var(--blue)']];
+document.getElementById('tl').innerHTML=steps.map(([y,t,d,c])=>`<div class="st" style="--c:${c}"><div class="dot">${y.slice(2)}</div><div class="y">${y}</div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+let off=23; // half-hours India is ahead (23 = 11.5 h)
+const t=document.getElementById('t'),b1=document.getElementById('b1'),b2=document.getElementById('b2');
+const awake=h=>h>=16&&h<46; // 8:00 AM to 11:00 PM, in half-hour slots
+const fmt=s=>{s=((s%48)+48)%48;const h=Math.floor(s/2),m=s%2?'30':'00',ap=h<12?'AM':'PM';return `${h%12||12}:${m} ${ap}`};
+function draw(){
+ let a='',b='';
+ for(let i=0;i<48;i++){
+  const here=awake(i),there=awake((i+off)%48);
+  a+=`<i style="background:${here&&there?'#2fe0a5':here?'#ffd23f':'#3d4f80'}"></i>`;
+  const j=((i-off)%48+48)%48,h2=awake(i),h1=awake(j);
+  b+=`<i style="background:${h1&&h2?'#2fe0a5':h2?'#ffd23f':'#3d4f80'}"></i>`;
+ }
+ b1.innerHTML=a;b2.innerHTML=b;
+ const s=+t.value,ok=awake(s)&&awake((s+off)%48);
+ document.getElementById('o1').textContent=fmt(s);
+ document.getElementById('o2').textContent=fmt(s+off)+(s+off>=48?' (next day)':'');
+ const v=document.querySelector('#verdict b');
+ v.textContent=ok?'Great time to call':awake(s)?'Family is asleep':'You should be asleep';
+ v.style.color=ok?'#2fe0a5':'#ffd23f';
+}
+const W=document.getElementById('w'),S=document.getElementById('s');
+W.onclick=()=>{off=23;W.setAttribute('aria-pressed','true');S.setAttribute('aria-pressed','false');draw()};
+S.onclick=()=>{off=21;S.setAttribute('aria-pressed','true');W.setAttribute('aria-pressed','false');draw()};
+t.oninput=draw;draw();
+}
+</script>
+</body>
+</html>
