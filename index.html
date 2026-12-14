@@ -9,14 +9,14 @@
 :root{color-scheme:dark;--bg:#0b1a33;--bg2:#13294b;--ink:#f5f7fb;--dim:#b7c3d8;--coral:#ff5f05;--blue:#4a9de6;--sun:#ffa25c;--mint:#2bb3e8;--line:#28426e}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 'Times New Roman',Times,serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:25px/1.6 'Times New Roman',Times,serif;overflow-x:clip}
 h1,h2,h3{font-family:'Times New Roman',Times,serif;line-height:1.05;margin:0 0 .5em;font-weight:800}
-h2{font-size:clamp(32px,5vw,50px)}h3{font-size:22px;line-height:1.2}
+h2{font-size:clamp(32px,5vw,50px)}h3{font-size:25px;line-height:1.2}
 p{margin:0 0 1em}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
 section{padding:84px 0}
-.lead{font-size:19px;color:var(--dim);max-width:62ch}
-.src{font-size:15px;color:var(--dim);margin-top:28px}
+.lead{font-size:25px;color:var(--dim);max-width:62ch}
+.src{font-size:25px;color:var(--dim);margin-top:28px}
 a{color:var(--blue)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -26,10 +26,10 @@ a{color:var(--blue)}
 <style>
 nav{position:sticky;top:0;z-index:10;background:rgba(11,26,51,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
-.logo{font:900 19px 'Times New Roman',Times,serif;color:var(--ink);text-decoration:none;flex:none}
+.logo{font:900 25px 'Times New Roman',Times,serif;color:var(--ink);text-decoration:none;flex:none}
 .logo b{color:var(--coral)}
 .links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
-.links a{flex:none;color:var(--dim);text-decoration:none;font-size:15px;font-weight:500;padding:10px 12px;border-radius:8px}
+.links a{flex:none;color:var(--dim);text-decoration:none;font-size:25px;font-weight:500;padding:10px 12px;border-radius:8px}
 .links a:hover,.links a:focus-visible{color:var(--ink);background:var(--bg2)}
 </style>
 <nav><div class="wrap">
@@ -41,11 +41,11 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
 <style>
 .hero{padding:56px 0 72px;background:radial-gradient(ellipse at 80% 30%,rgba(74,157,230,.22),transparent 60%),radial-gradient(ellipse at 10% 90%,rgba(255,95,5,.18),transparent 55%)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center}
-.tag{display:inline-block;background:var(--coral);color:#0b1a33;font-weight:700;font-size:15px;padding:6px 12px;border-radius:99px;margin-bottom:22px}
+.tag{display:inline-block;background:var(--coral);color:#0b1a33;font-weight:700;font-size:25px;padding:6px 12px;border-radius:99px;margin-bottom:22px}
 .hero h1{font-size:clamp(40px,6vw,64px);font-weight:900}
 .hero h1 span{color:var(--sun)}
-.q{font-size:21px;color:var(--ink);border-left:4px solid var(--blue);padding-left:16px;margin:22px 0}
-.by{color:var(--dim);font-size:15px}
+.q{font-size:25px;color:var(--ink);border-left:4px solid var(--blue);padding-left:16px;margin:22px 0}
+.by{color:var(--dim);font-size:25px}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:12px;font-weight:700;text-decoration:none}
 .btn.p{background:var(--sun);color:#0b1a33}.btn.s{border:2px solid var(--line);color:var(--ink)}
@@ -77,22 +77,22 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
 <path d="M296 322c0-48 16-78 34-78s34 30 34 78z" fill="#ffa25c"/>
 <g fill="#5a2a1e"><circle cx="152" cy="178" r="2.6"/><circle cx="168" cy="178" r="2.6"/><circle cx="242" cy="172" r="2.8"/><circle cx="258" cy="172" r="2.8"/><circle cx="324" cy="208" r="2.2"/><circle cx="336" cy="208" r="2.2"/></g>
 <g fill="none" stroke="#5a2a1e" stroke-width="2.4" stroke-linecap="round"><path d="M152 190q8 7 16 0"/><path d="M241 185q9 8 18 0"/><path d="M324 218q6 5 12 0"/></g>
-<rect x="74" y="72" width="150" height="34" rx="17" fill="rgba(0,0,0,.45)"/>
-<text x="90" y="95" fill="#fff" font-family="Times New Roman, serif" font-size="15" font-weight="600">Noida · 8:30 AM</text>
+<rect x="70" y="66" width="230" height="44" rx="22" fill="rgba(0,0,0,.45)"/>
+<text x="88" y="97" fill="#fff" font-family="Times New Roman, serif" font-size="25" font-weight="600">Noida · 8:30 AM</text>
 <!-- self view: student at night -->
 <rect x="370" y="220" width="118" height="88" rx="8" fill="url(#night)" stroke="#fff" stroke-width="3"/>
 <circle cx="470" cy="238" r="7" fill="#fff6d0"/><circle cx="474" cy="235" r="6" fill="#1d58a7"/>
 <circle cx="425" cy="262" r="17" fill="#1a0f0c"/><circle cx="425" cy="266" r="13" fill="#e8b48f"/>
 <path d="M398 308c0-26 12-38 27-38s27 12 27 38z" fill="#ff5f05"/>
-<text x="380" y="300" fill="#fff" font-family="Times New Roman, serif" font-size="15" font-weight="600">You</text>
+<text x="376" y="302" fill="#fff" font-family="Times New Roman, serif" font-size="25" font-weight="600">You</text>
 <!-- base -->
 <path d="M10 340h540l-28 34H38z" fill="#28426e"/><rect x="236" y="346" width="88" height="8" rx="4" fill="#0b1a33"/>
 <!-- call bar -->
 <g transform="translate(200 284)"><circle cx="20" cy="20" r="18" fill="#ff3b30"/><path d="M11 22q9-8 18 0" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round"/><circle cx="66" cy="20" r="18" fill="rgba(0,0,0,.5)"/><rect x="58" y="13" width="12" height="14" rx="2" fill="#fff"/><path d="M70 17l7-4v14l-7-4z" fill="#fff"/></g>
 <!-- labels -->
-<rect x="58" y="394" width="210" height="36" rx="18" fill="#13294b"/>
-<text x="76" y="418" fill="#cfe0ff" font-family="Times New Roman, serif" font-size="15" font-weight="600">Champaign · 9:00 PM</text>
-<text x="300" y="418" fill="#ffa25c" font-family="Times New Roman, serif" font-size="17" font-weight="800">11½ hours apart</text>
+<rect x="20" y="388" width="270" height="46" rx="23" fill="#13294b"/>
+<text x="36" y="419" fill="#cfe0ff" font-family="Times New Roman, serif" font-size="25" font-weight="600">Champaign · 9:00 PM</text>
+<text x="306" y="419" fill="#ffa25c" font-family="Times New Roman, serif" font-size="25" font-weight="800">11½ hours apart</text>
 </svg>
 </div></header>
 
@@ -100,13 +100,13 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
 #tech{background:var(--bg2)}
 .two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px}
 .apps{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 26px}
-.apps span{padding:8px 14px;border-radius:10px;font-weight:600;font-size:15px;background:#1a3460;border:1px solid var(--line)}
+.apps span{padding:8px 14px;border-radius:10px;font-weight:600;font-size:25px;background:#1a3460;border:1px solid var(--line)}
 .facts{display:grid;gap:14px}
 .fact{padding:18px 20px;border-radius:14px;background:#1a3460}
-.fact b{display:block;color:var(--sun);font-size:15px;margin-bottom:2px}
+.fact b{display:block;color:var(--sun);font-size:25px;margin-bottom:2px}
 .why{background:var(--blue);color:#0b1a33;border-radius:22px;padding:32px;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center}
 .why h3{font-size:28px}
-.why p{font-size:18px;margin-bottom:.8em}
+.why p{font-size:25px;margin-bottom:.8em}
 @media(max-width:860px){.two{grid-template-columns:1fr}}
 </style>
 <section id="tech"><div class="wrap two">
@@ -151,12 +151,12 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
 .tl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;position:relative}
 .tl::before{content:"";position:absolute;left:0;right:0;top:27px;height:4px;background:linear-gradient(90deg,var(--coral),var(--sun),var(--mint),var(--blue))}
 .st{padding-right:16px;position:relative}
-.dot{width:58px;height:58px;border-radius:50%;background:var(--bg);border:4px solid var(--c);display:grid;place-items:center;font:800 15px 'Times New Roman',Times,serif;color:var(--c);position:relative}
-.st h3{margin:16px 0 6px;font-size:19px}
-.st .y{font:800 24px 'Times New Roman',Times,serif;color:var(--c)}
-.st p{font-size:15px;color:var(--dim)}
-.pattern{margin-top:36px;padding:24px 28px;border-radius:18px;background:var(--sun);color:#0b1a33;font-size:19px;font-weight:500}
-@media(max-width:900px){.tl{grid-template-columns:1fr}.tl::before{left:27px;right:auto;top:0;bottom:0;width:4px;height:auto;background:linear-gradient(var(--coral),var(--sun),var(--mint),var(--blue))}.st{display:grid;grid-template-columns:58px minmax(0,1fr);column-gap:18px;padding:0 0 22px}.st .dot{grid-row:span 3}.st h3{margin-top:4px}.fail{grid-template-columns:1fr;gap:12px}}
+.dot{width:58px;height:58px;border-radius:50%;background:var(--bg);border:4px solid var(--c);display:grid;place-items:center;font:800 25px 'Times New Roman',Times,serif;color:var(--c);position:relative}
+.st h3{margin:16px 0 6px;font-size:25px}
+.st .y{font:800 25px 'Times New Roman',Times,serif;color:var(--c)}
+.st p{font-size:25px;color:var(--dim)}
+.pattern{margin-top:36px;padding:24px 28px;border-radius:18px;background:var(--sun);color:#0b1a33;font-size:25px;font-weight:500}
+@media(min-width:0){.tl{grid-template-columns:1fr}.tl::before{left:27px;right:auto;top:0;bottom:0;width:4px;height:auto;background:linear-gradient(var(--coral),var(--sun),var(--mint),var(--blue))}.st{display:grid;grid-template-columns:58px minmax(0,1fr);column-gap:18px;padding:0 0 22px}.st .dot{grid-row:span 3}.st h3{margin-top:4px}.fail{grid-template-columns:1fr;gap:12px}}
 </style>
 <section id="history"><div class="wrap">
 <h2>It started as a famous flop</h2>
@@ -183,7 +183,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
 .card{border-radius:20px;padding:28px;background:var(--c);color:#0b1a33}
 .card h3{font-size:26px}
 .card svg{width:44px;height:44px;margin-bottom:14px}
-.card p{font-size:16px}
+.card p{font-size:25px}
 .card .big{font:900 38px/1 'Times New Roman',Times,serif;margin:6px 0 4px}
 @media(max-width:860px){.imp{grid-template-columns:1fr}}
 </style>
@@ -221,7 +221,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
 .pc ul{list-style:none;margin:0;padding:0}
 .pc li{padding:12px 0 12px 34px;border-bottom:1px solid var(--line);position:relative}
 .pc li:last-child{border:0}
-.pc li::before{content:var(--m);position:absolute;left:0;top:10px;width:24px;height:24px;border-radius:50%;background:var(--c);color:#0b1a33;font-weight:900;display:grid;place-items:center;font-size:16px}
+.pc li::before{content:var(--m);position:absolute;left:0;top:10px;width:24px;height:24px;border-radius:50%;background:var(--c);color:#0b1a33;font-weight:900;display:grid;place-items:center;font-size:25px}
 @media(max-width:760px){.pc{grid-template-columns:1fr}}
 </style>
 <section id="proscons"><div class="wrap">
@@ -250,7 +250,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
 .stat .n{font:900 clamp(48px,7vw,76px)/1 'Times New Roman',Times,serif;color:var(--sun);margin-bottom:10px}
 .stat:nth-child(2) .n{color:var(--blue)}.stat:nth-child(3) .n{color:var(--mint)}
 .notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.notes p{background:rgba(255,255,255,.18);border-radius:16px;padding:20px 22px;margin:0;font-size:17px;font-weight:500}
+.notes p{background:rgba(255,255,255,.18);border-radius:16px;padding:20px 22px;margin:0;font-size:25px;font-weight:500}
 #problem .src{color:#13294b}
 @media(max-width:860px){.stats,.notes{grid-template-columns:1fr}}
 </style>
@@ -275,13 +275,13 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
 .idea-h span{color:var(--coral)}
 .feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:36px 0}
 .f{background:var(--bg2);border-radius:20px;padding:28px;border:1px solid var(--line)}
-.f .num{width:48px;height:48px;border-radius:14px;background:var(--c);color:#0b1a33;font:900 24px 'Times New Roman',Times,serif;display:grid;place-items:center;margin-bottom:16px}
+.f .num{width:48px;height:48px;border-radius:14px;background:var(--c);color:#0b1a33;font:900 25px 'Times New Roman',Times,serif;display:grid;place-items:center;margin-bottom:16px}
 .f h3{color:var(--c)}
 @media(max-width:860px){.feat{grid-template-columns:1fr}}
 </style>
 <section id="idea"><div class="wrap">
 <h2 class="idea-h">My idea: Home <span>&amp;</span> Here</h2>
-<p class="lead" style="font-size:22px;color:var(--ink)">What if video calls didn't just keep us connected to home, but helped us <b style="color:var(--sun)">build</b> a life here too?</p>
+<p class="lead" style="font-size:25px;color:var(--ink)">What if video calls didn't just keep us connected to home, but helped us <b style="color:var(--sun)">build</b> a life here too?</p>
 <div class="feat">
 <div class="f" style="--c:var(--coral)"><div class="num">1</div><h3>Calls with a purpose</h3><p>Instead of awkward "so… how's everything?" check-ins, calls built around doing something together: cooking a recipe from home, celebrating a festival, or a watch party. Research suggests video feels better when there's a reason for it.</p></div>
 <div class="f" style="--c:var(--sun)"><div class="num">2</div><h3>Peers from home, here</h3><p>New students get matched with older students from their home country at the same university, and they start talking online before they even land. Someone who's been there would have helped me a lot.</p></div>
@@ -294,24 +294,24 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
 .plan h3{font-size:30px}
 .plan .lead{color:#0b1a33}
 .ctl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 22px}
-.ctl button{min-height:44px;padding:0 18px;border-radius:12px;border:2px solid #0b1a33;background:transparent;color:#0b1a33;font:700 15px 'Times New Roman',Times,serif;cursor:pointer}
+.ctl button{min-height:44px;padding:0 18px;border-radius:12px;border:2px solid #0b1a33;background:transparent;color:#0b1a33;font:700 25px 'Times New Roman',Times,serif;cursor:pointer}
 .ctl button[aria-pressed=true]{background:#0b1a33;color:#fff}
 .ctl button:focus-visible,.plan input:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
-.row{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:center;margin-bottom:8px;font-weight:700;font-size:15px}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:center;margin-bottom:8px;font-weight:700;font-size:25px}
 .bar{display:grid;grid-template-columns:repeat(48,minmax(0,1fr));height:34px;border-radius:8px;overflow:hidden;background:#0b1a33}
 .bar i{display:block}
-.ticks{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;font-size:15px;margin-bottom:18px}
+.ticks{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;font-size:25px;margin-bottom:18px}
 .ticks div{display:flex;justify-content:space-between}
-.key{display:flex;flex-wrap:wrap;gap:16px;font-size:15px;font-weight:600;margin-bottom:22px}
+.key{display:flex;flex-wrap:wrap;gap:16px;font-size:25px;font-weight:600;margin-bottom:22px}
 .key span::before{content:"";display:inline-block;width:14px;height:14px;border-radius:4px;background:var(--k);margin-right:6px;vertical-align:-2px}
 .pick{background:#0b1a33;color:#fff;border-radius:18px;padding:22px 24px}
 .pick label{font-weight:700;display:block;margin-bottom:10px}
 .pick input{width:100%;height:32px;accent-color:var(--sun)}
 .out{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
-.out div{background:#1a3460;border-radius:14px;padding:14px 16px;font-size:15px;color:#cfe0ff}
-.out b{display:block;font:800 24px 'Times New Roman',Times,serif;color:#fff;margin-top:2px}
-#verdict b{font-size:20px}
-@media(max-width:640px){.out{grid-template-columns:1fr}.row,.ticks{grid-template-columns:72px minmax(0,1fr)}}
+.out div{background:#1a3460;border-radius:14px;padding:14px 16px;font-size:25px;color:#cfe0ff}
+.out b{display:block;font:800 25px 'Times New Roman',Times,serif;color:#fff;margin-top:2px}
+#verdict b{font-size:25px}
+@media(max-width:640px){.out{grid-template-columns:1fr}.row,.ticks{grid-template-columns:110px minmax(0,1fr)}}
 </style>
 <div class="wrap" style="padding-bottom:84px">
 <div class="plan" id="planner">
@@ -334,16 +334,16 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
 <div id="verdict">Verdict<b></b></div>
 </div>
 </div>
-<p style="font-size:15px;margin:16px 0 0">This idea is still a work in progress. It builds on Pennington (2021), Wawera &amp; McCamley (2019) and Abubakar (2026).</p>
+<p style="font-size:25px;margin:16px 0 0">This idea is still a work in progress. It builds on Pennington (2021), Wawera &amp; McCamley (2019) and Abubakar (2026).</p>
 </div>
 </div>
 
 <style>
 #refs{background:var(--bg2);border-top:1px solid var(--line)}
-#refs ol{columns:2 360px;column-gap:40px;padding-left:22px;margin:24px 0 0;color:var(--dim);font-size:15px}
+#refs ol{columns:2 360px;column-gap:40px;padding-left:22px;margin:24px 0 0;color:var(--dim);font-size:25px}
 #refs li{break-inside:avoid;margin-bottom:14px}
 #refs i{color:var(--ink)}
-footer{padding:34px 0;text-align:center;color:var(--dim);font-size:15px}
+footer{padding:34px 0;text-align:center;color:var(--dim);font-size:25px}
 footer b{color:var(--ink)}
 </style>
 <section id="refs"><div class="wrap">
