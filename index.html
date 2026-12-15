@@ -322,13 +322,14 @@ nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
 
 <main class="view" data-view="video">
 <style>
-.vid{aspect-ratio:16/9;border-radius:22px;border:3px dashed var(--line);display:grid;place-items:center;text-align:center;padding:24px;background:var(--bg2);color:var(--dim);margin-top:28px}
+.vid{aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#000;margin-top:28px}.vid iframe{width:100%;height:100%;border:0;display:block}.watch{margin-top:18px;font-size:25px}.watch a{color:var(--sun);font-weight:700}
 .vid b{display:block;color:var(--ink);font-size:30px;margin-bottom:8px}
 </style>
 <section id="vidsec"><div class="wrap">
 <h2>Video presentation</h2>
 <p class="lead">In this short video, I walk through the whole project: why I picked video calling, where it came from, what it does to us, and my idea for using it to help international students feel less alone.</p>
-<div class="vid" id="vidbox"><div><b>Video coming soon</b>My 2 to 3 minute presentation will go here.</div></div>
+<div class="vid" id="vidbox"><iframe src="https://www.youtube-nocookie.com/embed/iXkC4qxopWc" title="Home &amp; Here video presentation" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p class="watch"><a href="https://youtu.be/iXkC4qxopWc">Watch it on YouTube →</a></p>
 </div></section>
 <div class="wrap pager"><a class="back" href="#social-good">← Social good</a><a href="#references">References →</a></div>
 </main>
